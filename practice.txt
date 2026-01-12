@@ -1,0 +1,24 @@
+Linux & Networking & Cloud Practice Project
+
+1. Linux Basics:
+- mkdir mypractice
+- cd mypractice
+- touch file1.txt
+- ls
+- pwd
+- echo "Hello Linux" >> file1.txt
+- cat file1.txt
+
+2. Networking Basics:
+- curl http://example.com → نجح، HTML الصفحة ظهرت
+- ping -c 3 google.com → غير متاح على Play with Docker
+- ip a → عرضت IP الخاص بالVM
+- nslookup google.com → حل الاسم إلى IP
+
+ Cloud Basics:
+ 
+- IP: 192.168.0.19
+- Security concepts: Security Group / Firewall
+- Python / Nginx server → غير متاح على هذا Playground
+ curl http://127.0.0.1 → اختبار الوصول للخدمات (نجح إذا الخدمة شغالة)
+
